@@ -1,0 +1,153 @@
+
+
+ SAP2000 v25.3.1 Ultimate 64-bit (Analysis Build 9960/64)
+ File: C:\Users\ronis\Documents\MAE 101 Engineering Lab\Truss\Truss Bridge.LOG
+
+
+
+
+ B E G I N   A N A L Y S I S                                2026/11/13  02:19:51
+
+
+ RUNNING ANALYSIS WITHIN THE GUI PROCESS
+ USING THE ADVANCED SOLVER (PROVIDES LIMITED INSTABILITY INFORMATION)
+
+ NUMBER OF JOINTS                          =          26
+    WITH RESTRAINTS                        =           4
+ NUMBER OF FRAME/CABLE/TENDON ELEMENTS     =          47
+ NUMBER OF SHELL ELEMENTS                  =           8
+ NUMBER OF LOAD PATTERNS                   =           9
+ NUMBER OF ACCELERATION LOADS              =          12
+ NUMBER OF LOAD CASES                      =           8
+ NUMBER OF MASS SOURCES                    =           1
+
+ UNITS (FORCE, LENGTH, TEMPERATURE, TIME)  = lb, ft, °F, sec
+ GRAVITATIONAL ACCELERATION                =   32.174049
+
+ ADDRESSABLE PHYSICAL MEMORY (RAM)         =      15.652 GB
+
+ PARALLELIZATION OF ANALYSIS OPERATIONS:
+  (Env. variable SAPFIRE_NUM_THREADS not set)
+ NUMBER OF THREADS: STATE (AUTOMATIC)      =          10
+ NUMBER OF THREADS: STIFFNESS (AUTOMATIC)  =          10
+ NUMBER OF THREADS: EVENT (AUTOMATIC)      =          10
+ NUMBER OF THREADS: MOVE (AUTOMATIC)       =          10
+ NUMBER OF THREADS: RESPONSE (AUTOMATIC)   =          10
+ NUMBER OF THREADS: SOLVE (AUTOMATIC)      =          10
+ NUMBER OF THREADS: FORM (AUTOMATIC)       =          10
+
+
+ E L E M E N T   F O R M A T I O N                                      02:19:51
+
+
+
+ L I N E A R   E Q U A T I O N   S O L U T I O N                        02:19:51
+
+ FORMING STIFFNESS AT ZERO (UNSTRESSED) INITIAL CONDITIONS
+
+ TOTAL NUMBER OF EQUILIBRIUM EQUATIONS     =         138
+ NUMBER OF NON-ZERO STIFFNESS TERMS        =        2491
+
+ ---------------------------------
+ BASIC STABILITY CHECK FOR LINEAR LOAD CASES:
+    NUMBER OF NEGATIVE STIFFNESS EIGENVALUES SHOULD BE ZERO FOR STABILITY.
+    (NOTE: FURTHER CHECKS SHOULD BE CONSIDERED AS DEEMED NECESSARY,
+     SUCH AS REVIEWING EIGEN MODES FOR MECHANISMS AND RIGID-BODY MOTION)
+
+    NUMBER OF NEGATIVE EIGENVALUES         =           0,  OK.
+ ---------------------------------
+
+
+ L I N E A R   S T A T I C   C A S E S                                  02:19:51
+
+ USING STIFFNESS AT ZERO (UNSTRESSED) INITIAL CONDITIONS
+
+ TOTAL NUMBER OF CASES TO SOLVE            =           8
+ NUMBER OF CASES TO SOLVE PER BLOCK        =           8
+
+ LINEAR STATIC CASES TO BE SOLVED:
+
+ CASE: DEAD
+ CASE: CASE 1
+ CASE: CASE 2
+ CASE: CASE 3
+ CASE: CASE 4
+ CASE: CASE 5
+ CASE: CASE 6
+ CASE: CASE 7
+
+
+ A N A L Y S I S   C O M P L E T E                          2026/11/13  02:19:51
+
+
+ SAP2000 v25.3.1 Ultimate 64-bit (Analysis Build 9960/64)
+ File: C:\Users\ronis\Documents\MAE 101 Engineering Lab\Truss\Truss Bridge.LOG
+
+
+
+
+ B E G I N   A N A L Y S I S                                2026/12/03  01:15:17
+
+
+ RUNNING ANALYSIS WITHIN THE GUI PROCESS
+ USING THE ADVANCED SOLVER (PROVIDES LIMITED INSTABILITY INFORMATION)
+
+ NUMBER OF JOINTS                          =          26
+    WITH RESTRAINTS                        =           4
+ NUMBER OF FRAME/CABLE/TENDON ELEMENTS     =          47
+ NUMBER OF SHELL ELEMENTS                  =           8
+ NUMBER OF LOAD PATTERNS                   =           9
+ NUMBER OF ACCELERATION LOADS              =          12
+ NUMBER OF LOAD CASES                      =           9
+ NUMBER OF MASS SOURCES                    =           1
+
+ UNITS (FORCE, LENGTH, TEMPERATURE, TIME)  = lb, ft, °F, sec
+ GRAVITATIONAL ACCELERATION                =   32.174049
+
+ ADDRESSABLE PHYSICAL MEMORY (RAM)         =      15.652 GB
+
+ PARALLELIZATION OF ANALYSIS OPERATIONS:
+  (Env. variable SAPFIRE_NUM_THREADS not set)
+ NUMBER OF THREADS: STATE (AUTOMATIC)      =          10
+ NUMBER OF THREADS: STIFFNESS (AUTOMATIC)  =          10
+ NUMBER OF THREADS: EVENT (AUTOMATIC)      =          10
+ NUMBER OF THREADS: MOVE (AUTOMATIC)       =          10
+ NUMBER OF THREADS: RESPONSE (AUTOMATIC)   =          10
+ NUMBER OF THREADS: SOLVE (AUTOMATIC)      =          10
+ NUMBER OF THREADS: FORM (AUTOMATIC)       =          10
+
+
+ E L E M E N T   F O R M A T I O N                                      01:15:17
+
+
+
+ L I N E A R   E Q U A T I O N   S O L U T I O N                        01:15:17
+
+ FORMING STIFFNESS AT ZERO (UNSTRESSED) INITIAL CONDITIONS
+
+ TOTAL NUMBER OF EQUILIBRIUM EQUATIONS     =         138
+ NUMBER OF NON-ZERO STIFFNESS TERMS        =        2491
+
+ ---------------------------------
+ BASIC STABILITY CHECK FOR LINEAR LOAD CASES:
+    NUMBER OF NEGATIVE STIFFNESS EIGENVALUES SHOULD BE ZERO FOR STABILITY.
+    (NOTE: FURTHER CHECKS SHOULD BE CONSIDERED AS DEEMED NECESSARY,
+     SUCH AS REVIEWING EIGEN MODES FOR MECHANISMS AND RIGID-BODY MOTION)
+
+    NUMBER OF NEGATIVE EIGENVALUES         =           0,  OK.
+ ---------------------------------
+
+
+ L I N E A R   S T A T I C   C A S E S                                  01:15:17
+
+ USING STIFFNESS AT ZERO (UNSTRESSED) INITIAL CONDITIONS
+
+ TOTAL NUMBER OF CASES TO SOLVE            =           1
+ NUMBER OF CASES TO SOLVE PER BLOCK        =           1
+
+ LINEAR STATIC CASES TO BE SOLVED:
+
+ CASE: CASE 8
+
+
+ A N A L Y S I S   C O M P L E T E                          2026/12/03  01:15:17

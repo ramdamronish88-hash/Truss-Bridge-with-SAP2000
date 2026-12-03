@@ -1,0 +1,24 @@
+
+
+ SAP2000 v25.3.1 Ultimate 64-bit (Analysis Build 9960/64)                       
+ File: C:\Users\ronis\Documents\MAE 101 Engineering Lab\Truss\Truss Bridge.OUT  
+                                                                     
+                                                                       
+
+ D I S P L A C E M E N T   D E G R E E S   O F   F R E E D O M
+
+         (A) = Active DOF, equilibrium equation
+         (-) = Restrained DOF, reaction computed
+         (+) = Constrained DOF
+         (>) = External substructure DOF
+         ( ) = Null DOF
+
+  JOINTS              UX  UY  UZ  RX  RY  RZ
+       1               -   -   -   -   A   -
+       2 TO       4    A   A   A   A   A   A
+       5               A   -   -   -   A   -
+       6 TO       9    A   A   A   A   A   A
+      10               -   -   -   -   A   -
+      11 TO      13    A   A   A   A   A   A
+      14               A   -   -   -   A   -
+      15 TO      26    A   A   A   A   A   A

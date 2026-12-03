@@ -1,0 +1,8 @@
+ SAPFire results-database version:           79
+ Type    Result      File                  Records
+ Resp    Case        .Y05                        1                   772
+ Resp    Displ       .Y01                        1                   576
+ Resp    React       .Y04                        1                   576
+ Resp    JFJoint     .Y02                        1                   576
+ Resp    JFSpring    .Y03                        1                   576
+ Resp    DisplTran   .Y00                        1                   432
